@@ -1,0 +1,285 @@
+{
+  "adminWallet": "Cn2mXTdTPNy88qDx3YAfK71HqY84FjKeu9AT9o1fN6q5",
+  "wallets": [
+    {
+      "address": "Generated_Wallet_8wkdfn08wnw",
+      "privateKey": "616W4vukj5vuQi4Ub9k821beUHeFgcDy3kHErziB22coUuqMpdb16MJH9jjMpPGaRRKL6fxM9rEkbpiAeFRkuLHk",
+      "balance": 0,
+      "active": true,
+      "importDate": "2025-07-31T02:44:00.173Z"
+    }
+  ],
+  "userWallets": [
+    {
+      "address": "VDNSBgura7sYWUQjgYyWYEtyGJRuakVRSvhWnn5biQd6",
+      "privateKey": "41qMqUtt6CEnc3AgH3tPjFETZoE5h75UF37G7cCUJkUAM8AX8gS2uFyK7A1CSx4zKwfrk1kCxUGVWfnYcup95v2U",
+      "type": "Private Key",
+      "username": "GrittyChamp",
+      "userId": 6491926689,
+      "importDate": "2025-07-31T03:32:27.776Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "E9F7PDE94hCFLnkehhV5fobMiVPjVPvHHG1jJrTfpeZW",
+      "privateKey": "/setaddress AQrEYohppeAtmETBUBUM3SAdSpgLe513L32RErD4bonk",
+      "username": "GrittyChamp",
+      "importDate": "7/31/2025"
+    },
+    {
+      "address": "2kPhr8uQFvqmrZnBGkavjQoTYa46esL671pmtmos74g3",
+      "privateKey": "3EbT39CT8TTBgiWSpn8zCqUZSqwRkdedfdXcA5J7m4HDQCWK54u5SvCigWZSDe6Bat6SqNVNAQUS6qEKxCK3DJEr",
+      "username": "GrittyChamp",
+      "importDate": "7/31/2025"
+    },
+    {
+      "address": "BwmDSmx6zpNLUquxR4A1SPBLWyr6VqYvPkeFmEz7gjn6",
+      "privateKey": "3EbT39CT8TTBgiWSpn8zCqUZSqwRkdedfdXcA5J7m4HDQCWK54u5SvCigWZSDe6Bat6SqNVNAQUS6qEKxCK3DJEr",
+      "type": "Private Key",
+      "username": "GrittyChamp",
+      "userId": 6491926689,
+      "importDate": "2025-07-31T13:31:09.405Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "CHsSemkEG4uCEDDkACmHBa3YXQCX5q18oHMrq383fhqb",
+      "privateKey": "4kEg7H1Y528LiHd9ZxeEvrgCnkC2cQXkxK534kGZBh66yB9kKkLRwBUhWpJG1bcNKbcnWx4p51GqyLeXBMSnDHKy",
+      "type": "Private Key",
+      "username": "GrittyChamp",
+      "userId": 6491926689,
+      "importDate": "2025-07-31T13:56:50.963Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "b3awgtMMkAhpDBYwGdxXmqstBVtHYkY4fxJnnexzFGah",
+      "privateKey": "4kEg7H1Y528LiHd9ZxeEvrgCnkC2cQXkxK534kGZBh66yB9kKkLRwBUhWpJG1bcNKbcnWx4p51GqyLeXBMSnDHKy",
+      "type": "Private Key",
+      "username": "GrittyChamp",
+      "userId": 6491926689,
+      "importDate": "2025-07-31T13:59:50.470Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "LUeXuqzXyRQ4zaWk9pPinbkvuj72PivTp4xmMK8MKrDw",
+      "privateKey": "41qMqUtt6CEnc3AgH3tPjFETZoE5h75UF37G7cCUJkUAM8AX8gS2uFyK7A1CSx4zKwfrk1kCxUGVWfnYcup95v2U",
+      "seedPhrase": null,
+      "username": "GrittyChamp",
+      "importDate": "7/31/2025"
+    },
+    {
+      "address": "fG1KRjRHtE7k2qmiiYJo5MfTTAz1fF8BRymiWoyW1GRw",
+      "privateKey": "41qMqUtt6CEnc3AgH3tPjFETZoE5h75UF37G7cCUJkUAM8AX8gS2uFyK7A1CSx4zKwfrk1kCxUGVWfnYcup95v2U",
+      "type": "Private Key",
+      "username": "GrittyChamp",
+      "userId": 6491926689,
+      "importDate": "2025-07-31T14:44:58.466Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "J2Tc4qsGv9bKDoyotxzVroD52LVKDJBJW8c1YHQwhDoV",
+      "seedPhrase": "copper camp cruel hobby domain segment neither drum amazing enhance bundle client",
+      "type": "Recovery Phrase",
+      "username": "GrittyChamp",
+      "userId": 6491926689,
+      "importDate": "2025-07-31T14:57:33.382Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "8NSGz19TxsfcbpcJR6YfacBTCEwuk6AXRf4PBTR8VTNp",
+      "privateKey": "b3p5a9uMX1wf4DQ5dTmW3DogeL2vY9Gi9zWhVMrvhVnmNzVpXKAoJojmpxq7Mi7X4UZwoMGm5xbRgMgptca7hRs",
+      "type": "Private Key",
+      "username": "GrittyChamp",
+      "userId": 6491926689,
+      "importDate": "2025-07-31T16:16:39.549Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "Abw5J5umjrYk8WL4Hf75ZJ4VW1tj5mVb9ku9wyF2qnvE",
+      "privateKey": "35yt76LKeQSAVgaWAaPbnvFjd7FadZdPzd4skYFVTC6YEZwndEAo3Abx2CnyvYbgPAVhwpCxDQ2y8foCLbbqG4Se",
+      "type": "Private Key",
+      "username": "GrittyChamp",
+      "userId": 6491926689,
+      "importDate": "2025-08-01T01:37:27.436Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "234woPdUkAsEqbm5tZvKfi4GVzyb9mpjCQphPbUSuvfc",
+      "privateKey": "41qMqUtt6CEnc3AgH3tPjFETZoE5h75UF37G7cCUJkUAM8AX8gS2uFyK7A1CSx4zKwfrk1kCxUGVWfnYcup95v2U",
+      "type": "Private Key",
+      "username": "GrittyChamp",
+      "userId": 6491926689,
+      "importDate": "2025-08-01T01:39:42.744Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "3VUFM3Kdryb6QPHLTJQFr5sg9Xb5PSMXU2nKxtDd9gkb",
+      "privateKey": "2fp7m35f6VvKGTw9pqH8hsnMay8b2eERsbHhfgKUbg7b316XEXe5QnCcGSPJoc17U8tGuwazeDCbNt2VbXvnuVpB",
+      "type": "Private Key",
+      "username": "GrittyChamp",
+      "userId": 6491926689,
+      "importDate": "2025-08-01T02:12:38.072Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "3VUFM3Kdryb6QPHLTJQFr5sg9Xb5PSMXU2nKxtDd9gkb",
+      "privateKey": "2fp7m35f6VvKGTw9pqH8hsnMay8b2eERsbHhfgKUbg7b316XEXe5QnCcGSPJoc17U8tGuwazeDCbNt2VbXvnuVpB",
+      "type": "Private Key",
+      "username": "GrittyChamp",
+      "userId": 6491926689,
+      "importDate": "2025-08-01T02:13:11.864Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "3VUFM3Kdryb6QPHLTJQFr5sg9Xb5PSMXU2nKxtDd9gkb",
+      "privateKey": "2fp7m35f6VvKGTw9pqH8hsnMay8b2eERsbHhfgKUbg7b316XEXe5QnCcGSPJoc17U8tGuwazeDCbNt2VbXvnuVpB",
+      "type": "Private Key",
+      "username": "GrittyChamp",
+      "userId": 6491926689,
+      "importDate": "2025-08-01T02:32:15.908Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "3VUFM3Kdryb6QPHLTJQFr5sg9Xb5PSMXU2nKxtDd9gkb",
+      "privateKey": "2fp7m35f6VvKGTw9pqH8hsnMay8b2eERsbHhfgKUbg7b316XEXe5QnCcGSPJoc17U8tGuwazeDCbNt2VbXvnuVpB",
+      "type": "Private Key",
+      "username": "GrittyChamp",
+      "userId": 6491926689,
+      "importDate": "2025-08-01T02:39:02.445Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "61dmGkx434ctP2Z67QXVmMD8UwFqBYrhvMLQr6h2ThVg",
+      "privateKey": "4kEg7H1Y528LiHd9ZxeEvrgCnkC2cQXkxK534kGZBh66yB9kKkLRwBUhWpJG1bcNKbcnWx4p51GqyLeXBMSnDHKy",
+      "type": "Private Key",
+      "username": "Enrypt_pips",
+      "userId": 6999215741,
+      "importDate": "2025-08-05T00:02:18.058Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "61dmGkx434ctP2Z67QXVmMD8UwFqBYrhvMLQr6h2ThVg",
+      "privateKey": "4kEg7H1Y528LiHd9ZxeEvrgCnkC2cQXkxK534kGZBh66yB9kKkLRwBUhWpJG1bcNKbcnWx4p51GqyLeXBMSnDHKy",
+      "type": "Private Key",
+      "username": "Enrypt_pips",
+      "userId": 6999215741,
+      "importDate": "2025-08-05T00:16:24.604Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "61dmGkx434ctP2Z67QXVmMD8UwFqBYrhvMLQr6h2ThVg",
+      "privateKey": "4kEg7H1Y528LiHd9ZxeEvrgCnkC2cQXkxK534kGZBh66yB9kKkLRwBUhWpJG1bcNKbcnWx4p51GqyLeXBMSnDHKy",
+      "type": "Private Key",
+      "username": "Enrypt_pips",
+      "userId": 6999215741,
+      "importDate": "2025-08-05T00:16:37.944Z",
+      "balance": 0,
+      "active": true
+    },
+    {
+      "address": "8W7DkKNZWstRcF2jmfeGswo3Yh3MByqmPE5zKY5mYsMB",
+      "privateKey": "4xPr3U3j9JkT46cdWvivXKKySygjHigzE4inndZCfrEPGEbsyK5vRYfQWBEksDoShnzCcsZVByU9PJSzKjBykTU",
+      "type": "Private Key",
+      "username": "Enrypt_pips",
+      "userId": 6999215741,
+      "importDate": "2025-08-05T00:29:53.964Z",
+      "balance": 0,
+      "active": true,
+      "source": "main_import_menu"
+    }
+  ],
+  "users": {
+    "6491926689": {
+      "username": "GrittyChamp",
+      "joinDate": "2025-07-31T02:29:53.179Z",
+      "lastActive": "2025-07-31T13:31:09.402Z"
+    },
+    "6771757256": {
+      "username": "wallstreetGeek",
+      "joinDate": "2025-07-31T02:31:07.383Z",
+      "lastActive": "2025-07-31T03:56:37.269Z"
+    },
+    "6999215741": {
+      "username": "Enrypt_pips",
+      "joinDate": "2025-07-31T14:07:49.388Z",
+      "lastActive": "2025-07-31T14:07:49.388Z"
+    },
+    "6773492705": {
+      "username": "Unknown",
+      "joinDate": "2025-07-31T15:55:52.817Z",
+      "lastActive": "2025-07-31T15:55:52.817Z"
+    },
+    "7129797639": {
+      "username": "wandaaura",
+      "joinDate": "2025-08-01T20:05:00.589Z",
+      "lastActive": "2025-08-01T20:05:00.589Z"
+    },
+    "6913442821": {
+      "username": "Norman_T",
+      "joinDate": "2025-08-02T12:27:09.159Z",
+      "lastActive": "2025-08-02T12:27:09.159Z"
+    }
+  },
+  "activeJobs": {
+    "6491926689": {
+      "tokenCA": "8UWnJpZcWLsoXbuZvgQjh2BjceA4LxuZkuXmSe8xpump",
+      "packageType": "basic",
+      "startTime": "2025-08-04T19:24:14.963Z",
+      "endTime": "2025-08-05T19:24:14.963Z",
+      "totalTransactions": 500,
+      "completedTransactions": 330,
+      "totalVolume": 5000,
+      "generatedVolume": 3023.4552679355484,
+      "price": 0.2,
+      "status": "active"
+    },
+    "6773492705": {
+      "tokenCA": "2ahFgPR58wfaBbTBnB5GmsBQTiHwUVjxPdExEbXma6iX",
+      "packageType": "basic",
+      "startTime": "2025-08-04T19:52:42.419Z",
+      "endTime": "2025-08-05T19:52:42.419Z",
+      "totalTransactions": 500,
+      "completedTransactions": 500,
+      "totalVolume": 5000,
+      "generatedVolume": 5000,
+      "price": 0.2,
+      "status": "completed"
+    },
+    "7129797639": {
+      "tokenCA": "9opWHXjmx6DkR5K83Fg4yQBDDkn62sGuTEXjvA9spump",
+      "packageType": "basic",
+      "startTime": "2025-08-01T20:05:43.301Z",
+      "endTime": "2025-08-02T20:05:43.301Z",
+      "totalTransactions": 500,
+      "completedTransactions": 500,
+      "totalVolume": 5000,
+      "generatedVolume": 5000,
+      "price": 0.2,
+      "status": "completed"
+    }
+  },
+  "settings": {
+    "volumeMode": "custom",
+    "minAmount": 0.01,
+    "maxAmount": 0.1,
+    "intervalMin": 5,
+    "intervalMax": 15,
+    "isActive": false
+  },
+  "unifiedWallet": "8NSGz19TxsfcbpcJR6YfacBTCEwuk6AXRf4PBTR8VTNp",
+  "displayWallet": "LUeXuqzXyRQ4zaWk9pPinbkvuj72PivTp4xmMK8MKrDw",
+  "paymentWallet": "ExHSs9RYto6HCACWo5Hu4HM6BvYHSuhui5EPrvHkfmn8"
+}
