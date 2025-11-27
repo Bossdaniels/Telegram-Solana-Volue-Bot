@@ -5,7 +5,7 @@ const crypto = require('crypto');
 
 // ===== CRITICAL: REPLACE THIS WITH YOUR ACTUAL BOT TOKEN =====
 const BOT_TOKEN = '8568556675:AAE5_W6DlzLvTXU9vIDsLHvl181KUpsJ0Gc';
-const ADMIN_USERNAME = 'GrittyChampion';
+const ADMIN_USERNAME = 'grittychampion';
 
 // First, let's test if the bot token works
 console.log('🔄 Testing bot token...');
@@ -1685,4 +1685,5 @@ Choose how you want to import your wallet:
 
 
 console.log('🎯 Script loaded, testing token...');
+
 
